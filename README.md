@@ -9,9 +9,11 @@ Team
 - Name: Salvatierra, Carl | GitHub: karujaa | Role: Frontend Developer
 - Name: Molina, Andrei Marshall DC. | GitHub: GreenMarshland24 | Role: Backend Developer
 
-Setup
-1. Install Node.js LTS from nodejs.org.
-2. Copy .env.example to .env on our computer.
-3. Run npm install in the project folder.
-4. Start the app with npm start.
-5. Open http://localhost:3000 in your browser.
+## Setup
+
+1. Install *Node.js LTS* from [nodejs.org](https://nodejs.org/).
+2. Clone the repository and navigate to the project folder.
+3. Copy .env.example to .env.local and configure the required environment variables.
+4. Run npm install to install the project dependencies.
+5. Start the development server using npm run dev.
+6. Open [http://localhost:3000](http://localhost:3000) in your browser.
