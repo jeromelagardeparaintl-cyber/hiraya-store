@@ -1,22 +1,11 @@
--SCOPE
+SCOPE
 Required features:
-- Homepage
-- Product Catalog
-- Product Details
-- Search and Filtering
-- Shopping Cart
-- User Registration
-- User Login
-- Order Placement
-- Responsive Design
-  
+- Browse / search
+- Cart
+- Checkout
+- Stock
 Exclusions (not now):
-- Admin Dashboard
-- Delivery Tracking
-- Mobile Application
-- Automated Notifications
-- Advanced Inventory Management
-- Online Payment Gateway
+- Delivery tracking
 
 Feature |  Story ID | Acceptance condition |
 |:---|:---|:---|
