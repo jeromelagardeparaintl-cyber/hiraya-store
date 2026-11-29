@@ -1,4 +1,4 @@
-SCOPE
+-SCOPE
 Required features:
 - Homepage
 - Product Catalog
@@ -10,12 +10,12 @@ Required features:
 - Order Placement
 - Responsive Design
 Exclusions (not now):
-Admin Dashboard
-Delivery Tracking
-Mobile Application
-Automated Notifications
-Advanced Inventory Management
-Online Payment Gateway
+- Admin Dashboard
+- Delivery Tracking
+- Mobile Application
+- Automated Notifications
+- Advanced Inventory Management
+- Online Payment Gateway
 
 Feature |  Story ID | Acceptance condition |
 |:---|:---|:---|
