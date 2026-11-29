@@ -16,6 +16,7 @@ Mobile Application
 Automated Notifications
 Advanced Inventory Management
 Online Payment Gateway
+
 Feature |  Story ID | Acceptance condition |
 |:---|:---|:---|
 
