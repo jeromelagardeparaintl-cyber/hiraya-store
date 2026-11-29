@@ -1,16 +1,16 @@
 SCOPE 
 
 Required features:
-- Browse products without logging in: Category and Name Search
-- Quantity/add to cart
-- Registratiom
-- Login page: admin/user
+- Browse products without logging in (category filter and name search)
+- Quantity and add to cart
+- Registration
+- Login page (admin / user)
 - My Orders
-- Inventory Update
-- Stock sales 
-- Dashboard
+- Inventory update (add product, edit stock)
+-	Stock sales (stock decreases automatically after each order) 
+-	Dashboard (orders, status updates, basic totals)
 - Print receipt
-- Payment record
+-	Payment record (in-store payment method)
 
 Exclusions (not now):
 - Online payment gateway integration
