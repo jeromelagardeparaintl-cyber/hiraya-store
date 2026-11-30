@@ -18,6 +18,13 @@ Exclusions (not now):
 - Automated notifications
 - Mobile application development
 - Advanced sales analytics and reporting
+- Delivery address collection and shipping fee calculation
+- Order cancellation, refunds, and returns
+- Password reset and profile editing for customers
+- Product photo uploads
+- Discount codes, product reviews, and wishlists
+- Different administrator permission levels
+- Multiple languages and live exchange rates 
 
 Feature |  Story ID | Acceptance condition |
 |:---|:---|:---|
